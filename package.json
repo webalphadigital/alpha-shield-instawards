@@ -1,0 +1,28 @@
+{
+  "name": "alpha-shield",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "workspaces": [
+    "apps/frontend",
+    "apps/backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=alpha-shield-frontend",
+    "dev:backend:v2": "npm run dev:v2 --workspace=alpha-shield-backend",
+    "typecheck:frontend": "npm run typecheck --workspace=alpha-shield-frontend",
+    "typecheck:backend:v2": "npm run typecheck:v2 --workspace=alpha-shield-backend",
+    "test:frontend": "npm run test --workspace=alpha-shield-frontend",
+    "test:backend:v2": "npm run test:v2 --workspace=alpha-shield-backend",
+    "build:frontend": "npm run build --workspace=alpha-shield-frontend",
+    "build:backend:v2": "npm run build:v2 --workspace=alpha-shield-backend",
+    "start:frontend": "npm run start --workspace=alpha-shield-frontend",
+    "start:backend:v2": "npm run start:v2 --workspace=alpha-shield-backend",
+    "typecheck": "npm run typecheck:backend:v2 && npm run typecheck:frontend",
+    "test": "npm run test:backend:v2 && npm run test:frontend",
+    "build": "npm run build:backend:v2 && npm run build:frontend",
+    "verify": "npm run typecheck && npm run test && npm run build"
+  }
+}
