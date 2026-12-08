@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "strict": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "src/types/v2.ts",
+    "src/services/api-v2.ts",
+    "src/lib/supabase.ts",
+    "src/lib/wallets/connector.ts",
+    "src/app/(app)/multichain/page.tsx",
+    "src/lib/risk-labels.ts",
+    "src/lib/examples.ts",
+    "src/features/analysis/RiskReport.tsx",
+    "src/app/(app)/analyze/page.tsx",
+    "src/app/(app)/analysis/[id]/page.tsx",
+    "src/app/(app)/history/page.tsx",
+    "src/app/(app)/dashboard/page.tsx"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
