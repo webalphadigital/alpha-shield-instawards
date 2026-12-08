@@ -91,7 +91,7 @@ The sprint will be considered successful when a reviewer can:
 
 ## Development and repository scope
 
-The complete production source, environment configuration, and deployment instructions are maintained privately. This evaluation repository intentionally excludes environment files, operational deployment details, and internal database-status scripts.
+This repository contains a reviewed public source snapshot of the frontend, backend, tests, migrations, and technical documentation for evaluation. It intentionally excludes environment files, deployment runbooks, internal database-status scripts, and the automated threat-feed sync workflow. The private repository remains the canonical development source; changes made here do not update it.
 
 This public repository is intended to document the Stellar sprint scope, implementation evidence, tests, and demonstration artifacts as they become available. No feature should be described as completed until it has been implemented and verified.
 
